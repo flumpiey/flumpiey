@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T13:57:39.363Z",
+  "title": "Design System: Dru Connold GitHub Profile",
+  "extensions": {
+    "colorMeta": {
+      "ink-navy": {
+        "role": "primary",
+        "displayName": "Ink Navy",
+        "canonical": "#06004f",
+        "tonalRamp": [
+          "#020018",
+          "#030028",
+          "#040037",
+          "#06004f",
+          "#514d84",
+          "#8380a7",
+          "#b4b3ca",
+          "#e1e0ea"
+        ]
+      },
+      "signal-lime": {
+        "role": "primary",
+        "displayName": "Signal Lime",
+        "canonical": "#f2ff26",
+        "tonalRamp": [
+          "#494d0b",
+          "#798013",
+          "#a9b31b",
+          "#f2ff26",
+          "#f6ff67",
+          "#f9ff93",
+          "#fbffbe",
+          "#fdffe5"
+        ]
+      },
+      "poster-cream": {
+        "role": "neutral",
+        "displayName": "Poster Cream",
+        "canonical": "#f5f0e8",
+        "tonalRamp": [
+          "#4a4846",
+          "#7b7874",
+          "#aca8a2",
+          "#f5f0e8",
+          "#f8f5ef",
+          "#faf8f4",
+          "#fcfbf8",
+          "#fefdfc"
+        ]
+      },
+      "cream-surface": {
+        "role": "neutral",
+        "displayName": "Cream Surface",
+        "canonical": "#eae4d8",
+        "tonalRamp": [
+          "#464441",
+          "#75726c",
+          "#a4a097",
+          "#eae4d8",
+          "#f0ece4",
+          "#f5f2ec",
+          "#f9f7f3",
+          "#fcfcfa"
+        ]
+      },
+      "deep-navy": {
+        "role": "neutral",
+        "displayName": "Deep Navy",
+        "canonical": "#030030",
+        "tonalRamp": [
+          "#01000e",
+          "#020018",
+          "#020022",
+          "#030030",
+          "#4f4d6e",
+          "#818098",
+          "#b3b3c1",
+          "#e1e0e6"
+        ]
+      },
+      "surface-navy": {
+        "role": "neutral",
+        "displayName": "Surface Navy",
+        "canonical": "#110a62",
+        "tonalRamp": [
+          "#05031d",
+          "#090531",
+          "#0c0745",
+          "#110a62",
+          "#585491",
+          "#8885b1",
+          "#b8b6d0",
+          "#e2e2ec"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#3a3578",
+        "tonalRamp": [
+          "#111024",
+          "#1d1b3c",
+          "#292554",
+          "#3a3578",
+          "#7572a1",
+          "#9d9abc",
+          "#c4c2d7",
+          "#e7e7ef"
+        ]
+      },
+      "muted-ink-dark": {
+        "role": "neutral",
+        "displayName": "Muted Ink Dark",
+        "canonical": "#cccce0",
+        "tonalRamp": [
+          "#3d3d43",
+          "#666670",
+          "#8f8f9d",
+          "#cccce0",
+          "#dbdbe9",
+          "#e6e6f0",
+          "#f0f0f6",
+          "#f9f9fb"
+        ]
+      },
+      "link-blue": {
+        "role": "neutral",
+        "displayName": "Link Blue",
+        "canonical": "#202d85",
+        "tonalRamp": [
+          "#0a0e28",
+          "#101743",
+          "#161f5d",
+          "#202d85",
+          "#636caa",
+          "#9096c2",
+          "#bcc0da",
+          "#e4e6f0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the banner only, with a fixed textLength."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The role line on the lime band, 44px with a fixed textLength."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The banner header labels."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Role Band",
+      "kind": "custom",
+      "refersTo": "role-band",
+      "description": "The full-width lime band at the foot of the banner, with the role in navy.",
+      "html": "<div class=\"ds-band\">SENIOR FULL-STACK AND AI ENGINEER</div>",
+      "css": ".ds-band { display: flex; align-items: center; height: 88px; padding: 0 48px; background: #f2ff26; color: #06004f; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 44px; }"
+    },
+    {
+      "name": "Name Mark",
+      "kind": "custom",
+      "refersTo": "name-mark",
+      "description": "The light-theme banner name, with a lime field behind the surname.",
+      "html": "<div class=\"ds-name\">DRU <mark>CONNOLD.</mark></div>",
+      "css": ".ds-name { background: #f5f0e8; color: #06004f; padding: 24px 48px; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-size: 96px; line-height: 1; } .ds-name mark { background: #f2ff26; color: #06004f; padding: 0 0.1em; }"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge-label",
+      "description": "A shields.io for-the-badge link: lime label, navy message.",
+      "html": "<a class=\"ds-badge\" href=\"#\"><span class=\"ds-badge-l\">SITE</span><span class=\"ds-badge-m\">FLUMPIEY.GITHUB.IO</span></a>",
+      "css": ".ds-badge { display: inline-flex; height: 28px; font-family: Verdana, sans-serif; font-size: 10px; letter-spacing: 0.1em; text-decoration: none; } .ds-badge-l { background: #f2ff26; color: #06004f; padding: 0 12px; display: flex; align-items: center; } .ds-badge-m { background: #06004f; color: #f5f0e8; padding: 0 12px; display: flex; align-items: center; font-weight: 700; } .ds-badge:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }"
+    },
+    {
+      "name": "Project List",
+      "kind": "custom",
+      "refersTo": "project-list",
+      "description": "Plain Markdown list: bold repo link, then one sentence.",
+      "html": "<ul class=\"ds-list\"><li><a href=\"#\"><strong>manager-mcp</strong></a>: MCP server for a self-hosted accounting instance.</li></ul>",
+      "css": ".ds-list { font-family: 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.5; color: #06004f; } .ds-list a { color: #202d85; } .ds-list a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Rescue Poster",
+    "overview": "The profile README is the GitHub edition of the Rescue Poster from flumpiey.github.io. A heavy grotesque name, a strict grid and flat fields of ink navy, poster cream and signal lime carry it. The banner is the poster; everything below it is plain text that states one fact at a time.\n\nThe system is flat and typographic. Hierarchy comes from scale, weight and field colour, never from shadow, gradient or rounded corners. GitHub controls the page around the README, so the authored images bring their own fields and work on both GitHub themes. Text carries every route and every project, so the page still works when an image service fails.\n\nThe source of the tokens is `src/app.css` in the flumpiey.github.io repository. That repository is read only from here.\n\n- Flat colour fields with square corners; no shadows, gradients or glass.\n- One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).\n- Light and dark variants for every themed image, with no pure white in either.\n- Lime fields always carry navy text.\n- Plain Markdown text for routes and projects; images only where they add identity.",
+    "keyCharacteristics": [
+      "Flat colour fields with square corners; no shadows, gradients or glass.",
+      "One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).",
+      "Light and dark variants for every themed image, with no pure white in either.",
+      "Lime fields always carry navy text.",
+      "Plain Markdown text for routes and projects; images only where they add identity."
+    ],
+    "rules": [
+      {
+        "name": "The Lime Carries Navy Rule",
+        "body": "A lime field carries Ink Navy text (17.05:1). Never put lime text on cream (1.03:1) or on GitHub's light page (1.10:1). Lime text appears only on navy (17.05:1) or on GitHub's dark page.",
+        "section": "colors"
+      },
+      {
+        "name": "The No White Rule",
+        "body": "Never use #FFFFFF in an authored image. The shields.io badges are the one exception: shields.io sets the message text to #FFFFFF (18.74:1 on navy) and the label text to #333333 (11.50:1 on lime), and no badge parameter changes either.",
+        "section": "colors"
+      },
+      {
+        "name": "The Both Themes Rule",
+        "body": "Every image with text either brings its own field (navy or lime) or ships as a light and dark pair in `<picture>`. Test each pair at 4.5:1 or better.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fallback Rule",
+        "body": "SVG images on GitHub cannot load web fonts. Give every SVG text the full stack and a fixed `textLength` where the width matters.",
+        "section": "typography"
+      },
+      {
+        "name": "The Phone Floor Rule",
+        "body": "The banner renders at 0.24 scale in a 308px phone column. Text that must be read is 44px or larger in source units; smaller text is detail that also appears elsewhere on the page.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "No eyebrow labels above headings and no decorative numbers. Headings are plain Markdown `##`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Field Rule",
+        "body": "A block changes colour. It never floats.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the hex values from the frontmatter, which match `src/app.css` in flumpiey.github.io.",
+      "Do ship a light and dark pair for every themed image with text.",
+      "Do keep lime fields with Ink Navy text.",
+      "Do keep every corner square.",
+      "Do give every image alt text that states its content.",
+      "Do encode commas in `srcset` URLs as `%2C`.",
+      "Do carry routes and projects in text, so the page survives an image service outage."
+    ],
+    "donts": [
+      "Don't put lime text on cream or on GitHub's light page.",
+      "Don't use #FFFFFF in an authored SVG.",
+      "Don't add shadows, gradients, glass or rounded corners.",
+      "Don't add emojis, eyebrow labels or decorative numbers.",
+      "Don't add auto-playing animation: an image cannot be paused (WCAG 2.2.2).",
+      "Don't add stats cards, grade rings or view counters.",
+      "Don't use the sunburst or rising sun motifs."
+    ]
+  }
+}

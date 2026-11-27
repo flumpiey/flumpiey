@@ -2,21 +2,23 @@ name: Latest blog posts
 
 # Disabled: no RSS feed exists yet. The job skips until the repository variable
 # BLOG_FEED_URL holds a feed URL (Settings > Secrets and variables > Actions > Variables).
+# When you enable it, also add a "## Latest posts" heading above the markers in README.md.
 on:
   schedule:
     - cron: "0 4 * * *"
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   update-readme:
     if: ${{ vars.BLOG_FEED_URL != '' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v5
-      - uses: gautamkrishnar/blog-post-workflow@1.9.7
+      - uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # 1.9.7
         with:
           feed_list: ${{ vars.BLOG_FEED_URL }}
           max_post_count: 5
