@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t">
+  <title id="t">Dru Connold. Senior full-stack and AI engineer, South Africa.</title>
+  <style>
+    text { font-family: Archivo, "Helvetica Neue", Arial, sans-serif; }
+    .label { font-size: 18px; font-weight: 700; letter-spacing: 0.12em; }
+    .name { font-size: 140px; font-weight: 900; }
+    .role { font-size: 26px; font-weight: 800; letter-spacing: 0.04em; }
+  </style>
+  <rect width="1280" height="320" fill="#06004f"/>
+  <text class="label" x="48" y="52" fill="#cccce0">GITHUB / FLUMPIEY</text>
+  <text class="label" x="1232" y="52" fill="#cccce0" text-anchor="end">SOUTH AFRICA</text>
+  <rect x="48" y="68" width="1184" height="2" fill="#f5f0e8" fill-opacity="0.22"/>
+  <text class="name" x="48" y="222" fill="#f5f0e8" textLength="250" lengthAdjust="spacingAndGlyphs">DRU</text>
+  <text class="name" x="336" y="222" fill="#f2ff26" textLength="668" lengthAdjust="spacingAndGlyphs">CONNOLD.</text>
+  <rect x="0" y="256" width="1280" height="64" fill="#f2ff26"/>
+  <text class="role" x="48" y="297" fill="#06004f">SENIOR FULL-STACK AND AI ENGINEER</text>
+  <text class="role" x="1232" y="297" fill="#06004f" text-anchor="end">MCP / AGENTS / RESCUES</text>
+</svg>
