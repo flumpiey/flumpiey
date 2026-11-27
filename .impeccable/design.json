@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T13:57:39.363Z",
+  "generatedAt": "2026-11-27T14:07:09.800Z",
   "title": "Design System: Dru Connold GitHub Profile",
   "extensions": {
     "colorMeta": {
@@ -152,10 +152,24 @@
       "label": {
         "displayName": "Label",
         "purpose": "The banner header labels."
+      },
+      "typing": {
+        "displayName": "Typing",
+        "purpose": "The readme-typing-svg line under the banner; plays once."
+      },
+      "card": {
+        "displayName": "Card",
+        "purpose": "Project card banners: 84px name, 26px band line, 16px label."
       }
     },
     "shadows": [],
-    "motion": [],
+    "motion": [
+      {
+        "name": "typing-once",
+        "value": "readme-typing-svg duration 3000ms, pause 1200ms, repeat=false",
+        "purpose": "The only motion: four lines typed once, frozen on the last. Accepted WCAG 2.2.2 exception."
+      }
+    ],
     "breakpoints": []
   },
   "components": [
@@ -184,6 +198,14 @@
       "css": ".ds-badge { display: inline-flex; height: 28px; font-family: Verdana, sans-serif; font-size: 10px; letter-spacing: 0.1em; text-decoration: none; } .ds-badge-l { background: #f2ff26; color: #06004f; padding: 0 12px; display: flex; align-items: center; } .ds-badge-m { background: #06004f; color: #f5f0e8; padding: 0 12px; display: flex; align-items: center; font-weight: 700; } .ds-badge:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }"
     },
     {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "A repo banner at 49% width: cream field, logo square, 84px name, lime band line.",
+      "html": "<div class=\"ds-pcard\"><small>MCP SERVER / PYTHON / STDIO</small><strong>MANAGER-MCP</strong><span>Read-first accounting access for AI assistants</span></div>",
+      "css": ".ds-pcard { display: grid; width: 420px; background: #f5f0e8; color: #06004f; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-pcard small { padding: 12px 16px 0; font-size: 8px; font-weight: 700; color: #3a3578; } .ds-pcard strong { padding: 4px 16px 10px; font-size: 28px; font-weight: 900; } .ds-pcard span { background: #f2ff26; padding: 6px 16px; font-size: 9px; font-weight: 700; }"
+    },
+    {
       "name": "Project List",
       "kind": "custom",
       "refersTo": "project-list",
@@ -194,13 +216,13 @@
   ],
   "narrative": {
     "northStar": "The Rescue Poster",
-    "overview": "The profile README is the GitHub edition of the Rescue Poster from flumpiey.github.io. A heavy grotesque name, a strict grid and flat fields of ink navy, poster cream and signal lime carry it. The banner is the poster; everything below it is plain text that states one fact at a time.\n\nThe system is flat and typographic. Hierarchy comes from scale, weight and field colour, never from shadow, gradient or rounded corners. GitHub controls the page around the README, so the authored images bring their own fields and work on both GitHub themes. Text carries every route and every project, so the page still works when an image service fails.\n\nThe source of the tokens is `src/app.css` in the flumpiey.github.io repository. That repository is read only from here.\n\n- Flat colour fields with square corners; no shadows, gradients or glass.\n- One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).\n- Light and dark variants for every themed image, with no pure white in either.\n- Lime fields always carry navy text.\n- Plain Markdown text for routes and projects; images only where they add identity.",
+    "overview": "The profile README is the GitHub edition of the Rescue Poster from flumpiey.github.io. A heavy grotesque name, a strict grid and flat fields of ink navy, poster cream and signal lime carry it. The banner is the poster, and each project card is a smaller poster in the same grammar. Everything else is plain text that states one fact at a time.\n\nThe system is flat and typographic. Hierarchy comes from scale, weight and field colour, never from shadow, gradient or rounded corners. GitHub controls the page around the README, so the authored images bring their own fields and work on both GitHub themes. Text carries every route and every project, so the page still works when an image service fails.\n\nThe source of the tokens is `src/app.css` in the flumpiey.github.io repository. That repository is read only from here.\n\n- Flat colour fields with square corners; no shadows, gradients or glass.\n- One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).\n- Light and dark variants for every themed image, with no pure white in either.\n- Lime fields always carry navy text.\n- Project cards are repo banners in the same Swiss grammar, with a plain text list under them as the fallback.",
     "keyCharacteristics": [
       "Flat colour fields with square corners; no shadows, gradients or glass.",
       "One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).",
       "Light and dark variants for every themed image, with no pure white in either.",
       "Lime fields always carry navy text.",
-      "Plain Markdown text for routes and projects; images only where they add identity."
+      "Project cards are repo banners in the same Swiss grammar, with a plain text list under them as the fallback."
     ],
     "rules": [
       {
@@ -253,7 +275,7 @@
       "Don't use #FFFFFF in an authored SVG.",
       "Don't add shadows, gradients, glass or rounded corners.",
       "Don't add emojis, eyebrow labels or decorative numbers.",
-      "Don't add auto-playing animation: an image cannot be paused (WCAG 2.2.2).",
+      "Don't loop animation. The typing line plays once (`repeat=false`). It still runs about 17 s with no pause control, which fails WCAG 2.2.2; the owner accepted this exception on 2026-11-27. Add no other animation.",
       "Don't add stats cards, grade rings or view counters.",
       "Don't use the sunburst or rising sun motifs."
     ]

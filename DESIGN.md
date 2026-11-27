@@ -72,7 +72,7 @@ components:
 
 **Creative North Star: "The Rescue Poster"**
 
-The profile README is the GitHub edition of the Rescue Poster from flumpiey.github.io. A heavy grotesque name, a strict grid and flat fields of ink navy, poster cream and signal lime carry it. The banner is the poster; everything below it is plain text that states one fact at a time.
+The profile README is the GitHub edition of the Rescue Poster from flumpiey.github.io. A heavy grotesque name, a strict grid and flat fields of ink navy, poster cream and signal lime carry it. The banner is the poster, and each project card is a smaller poster in the same grammar. Everything else is plain text that states one fact at a time.
 
 The system is flat and typographic. Hierarchy comes from scale, weight and field colour, never from shadow, gradient or rounded corners. GitHub controls the page around the README, so the authored images bring their own fields and work on both GitHub themes. Text carries every route and every project, so the page still works when an image service fails.
 
@@ -84,7 +84,7 @@ The source of the tokens is `src/app.css` in the flumpiey.github.io repository. 
 - One heavy grotesque family (Archivo, with Helvetica Neue and Arial as the image fallback).
 - Light and dark variants for every themed image, with no pure white in either.
 - Lime fields always carry navy text.
-- Plain Markdown text for routes and projects; images only where they add identity.
+- Project cards are repo banners in the same Swiss grammar, with a plain text list under them as the fallback.
 
 ## Colors
 
@@ -124,6 +124,8 @@ A three-colour poster palette: ink navy, poster cream and one signal lime, with 
 - **Display** (900, 140px, uppercase): the name in the banner. `textLength` with `lengthAdjust="spacingAndGlyphs"` fixes the width of "DRU" (250px) and "CONNOLD." (668px), so the layout holds when the font falls back.
 - **Title** (800, 44px, uppercase): the role line on the lime band, with a fixed `textLength` of 900px. It renders at about 10.5px in a 308px phone column.
 - **Label** (700, 24px, 0.1em tracking, uppercase): the banner header labels. They are desktop detail; the alt text and the README text carry the same facts.
+- **Typing** (800, 24px, Archivo): the readme-typing-svg line under the banner. The service embeds Archivo itself.
+- **Card** (900, 84px name; 700, 26px band line; 700, 16px label): the project card banners, 1280 x 240, shown at 49% width.
 
 ### Named Rules
 
@@ -137,7 +139,9 @@ A three-colour poster palette: ink navy, poster cream and one signal lime, with 
 
 The banner is 1280 x 360 and scales to 100% of the README column. It has a 48px margin, a header row at y=54 with a rule at y=72, the name on a baseline at y=230, and an 88px lime band across the full width at the bottom.
 
-The README order is fixed: banner, one static bold line, badge row, intro (two short paragraphs), What I'm building, Tools, the blog markers, Work with me. The blog section has no heading until a feed exists. The page ends on text routes, not on images.
+The README order is fixed: banner, typing line, badge row, intro (two short paragraphs), What I'm building (cards in a 2 x 3 grid, then the text list), Tools, the blog markers, Work with me.
+
+Cards sit two to a source line, each at `width="49%"`. Keep each pair on one line: a line break between two cards can render as a hard break and stack them. The blog section has no heading until a feed exists. The page ends on text routes, not on images.
 
 Tool icons are one skillicons image with `perline=12`, so every row has the same icon size.
 
@@ -168,9 +172,20 @@ Flat and declarative: each component states one fact.
 
 shields.io with `style=for-the-badge`, `labelColor=f2ff26` and `color=06004f`. The label is uppercase (SITE, COMPANY, CV, LINKEDIN). Escape a dash in a message as `--`, and a space as `_`. Logos use `logoColor=06004f`. Alt text states the label and the message.
 
+### Typing Line
+
+readme-typing-svg with `font=Archivo&weight=800` and `repeat=false`, so it types four lines once and freezes on the last: "Rescuing unstable systems to production quality". The text is Signal Lime on the dark theme and Ink Navy on the light theme, as a `<picture>` pair. The alt text carries all four lines.
+
+### Project Cards
+
+Each card is the repo's own banner pair (`assets/banner-light.svg`, `assets/banner-dark.svg`): cream or navy field, a 64px logo square at the top right, a muted label row, the name at 84px and a lime band with one line in navy.
+
+- **Public repos** load the banners from the repo itself (`https://github.com/flumpiey/<repo>/raw/main/assets/...`) and link to the repo.
+- **Private repos** use copies in `assets/cards/` in this repo, with no link, and say "(private)" in the alt text and the text list. A README cannot load images from a private repo.
+
 ### Project List
 
-A Markdown list: the repo name as a bold link, then one plain sentence. It never depends on an image service, so it cannot go stale or break.
+A Markdown list under the cards: the repo name as a bold link (plain bold for a private repo), then one plain sentence. It never depends on an image, so it survives a broken card.
 
 ### Tool Icons
 
@@ -194,6 +209,6 @@ One skillicons.dev image with `perline=12`, as a `<picture>` pair: `theme=light`
 - **Don't** use #FFFFFF in an authored SVG.
 - **Don't** add shadows, gradients, glass or rounded corners.
 - **Don't** add emojis, eyebrow labels or decorative numbers.
-- **Don't** add auto-playing animation: an image cannot be paused (WCAG 2.2.2).
+- **Don't** loop animation. The typing line plays once (`repeat=false`). It still runs about 17 s with no pause control, which fails WCAG 2.2.2; the owner accepted this exception on 2026-11-27. Add no other animation.
 - **Don't** add stats cards, grade rings or view counters.
 - **Don't** use the sunburst or rising sun motifs.

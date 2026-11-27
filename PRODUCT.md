@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-GitHub-flavoured Markdown with inline HTML in `README.md`, rendered by github.com. There is no build step and no runtime. Images are local SVGs in `assets/` or external image services (shields.io, skillicons.dev). Routes and projects are plain text, so the page works when a service fails. A GitHub Actions workflow (`.github/workflows/blog-posts.yml`) can write posts between the `BLOG-POST-LIST` markers.
+GitHub-flavoured Markdown with inline HTML in `README.md`, rendered by github.com. There is no build step and no runtime. Images are local SVGs in `assets/`, banners from the public project repos, or external image services (shields.io, readme-typing-svg, skillicons.dev). Routes and projects are also plain text, so the page works when an image fails. A GitHub Actions workflow (`.github/workflows/blog-posts.yml`) can write posts between the `BLOG-POST-LIST` markers.
 
 ## Users
 
@@ -43,7 +43,7 @@ Project rescue: Dru takes unstable or failed builds to production quality. The c
 - The repository is public. Committed files contain no email addresses, phone numbers, hostnames, client names, Windows paths or tokens.
 - Contact details stay protected from scrapers. Link to the site and LinkedIn, not to raw email or phone.
 - Make no claims beyond the site copy (flumpiey.github.io) and the CV. Add no metrics, testimonials or client claims.
-- Project cards show only public, non-client repositories: manager-mcp, linkwarden-mcp, dstack-skills, devcontainer-features.
+- Project cards show only the owner's own, non-client projects. Public repos link to the repo: manager-mcp, linkwarden-mcp, devcontainer-features. Private repos show a card with no link and say "private": dstack, PriceSentry, Whenstill (repo name MeditationTimer).
 - The site repository (flumpiey.github.io) is the source of truth for content and design tokens. Do not edit it from here.
 - Open decision: no RSS feed exists. The blog workflow skips until the repository variable `BLOG_FEED_URL` holds a feed URL.
 
@@ -71,3 +71,5 @@ Project rescue: Dru takes unstable or failed builds to production quality. The c
 ## Accessibility & Inclusion
 
 WCAG 2.2 AA is a required standard. Every image has alt text. Text contrast is 4.5:1 or better in both themes.
+
+Accepted exception (owner decision, 2026-11-27): the typing line plays once for about 17 s with no pause control, which fails WCAG 2.2.2. Its alt text carries all four lines.

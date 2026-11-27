@@ -3,7 +3,12 @@
   <img src="assets/banner-light.svg" alt="Dru Connold. Senior full-stack and AI engineer, South Africa. MCP, agents and rescues." width="100%">
 </picture>
 
-**Rescuing unstable systems to production quality.**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Archivo&weight=800&size=24&duration=3000&pause=1200&repeat=false&color=F2FF26&vCenter=true&width=640&height=40&lines=Senior+full-stack+and+AI+engineer;MCP+servers+and+tooling+for+LLM+agents;Based+in+South+Africa;Rescuing+unstable+systems+to+production+quality">
+    <img alt="Senior full-stack and AI engineer. MCP servers and tooling for LLM agents. Based in South Africa. Rescuing unstable systems to production quality." src="https://readme-typing-svg.demolab.com/?font=Archivo&weight=800&size=24&duration=3000&pause=1200&repeat=false&color=06004F&vCenter=true&width=640&height=40&lines=Senior+full-stack+and+AI+engineer;MCP+servers+and+tooling+for+LLM+agents;Based+in+South+Africa;Rescuing+unstable+systems+to+production+quality">
+  </picture>
+</p>
 
 <p>
   <a href="https://flumpiey.github.io"><img alt="Site: flumpiey.github.io" src="https://img.shields.io/badge/SITE-flumpiey.github.io-06004f?style=for-the-badge&labelColor=f2ff26"></a>
@@ -18,10 +23,16 @@ My current focus is AI and agent tooling: MCP servers, Claude API integrations, 
 
 ## What I'm building
 
+<a href="https://github.com/flumpiey/manager-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/flumpiey/manager-mcp/raw/main/assets/banner-dark.svg"><img alt="manager-mcp: read-first, scope-gated Manager.io accounting for AI assistants" src="https://github.com/flumpiey/manager-mcp/raw/main/assets/banner-light.svg" width="49%"></picture></a> <a href="https://github.com/flumpiey/linkwarden-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/flumpiey/linkwarden-mcp/raw/main/assets/banner-dark.svg"><img alt="linkwarden-mcp: ask your AI about your Linkwarden bookmarks, collections and tags" src="https://github.com/flumpiey/linkwarden-mcp/raw/main/assets/banner-light.svg" width="49%"></picture></a><br>
+<a href="https://github.com/flumpiey/devcontainer-features"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/flumpiey/devcontainer-features/raw/main/assets/banner-dark.svg"><img alt="devcontainer-features: Dev Container Features for Orca, Tailscale, Node limits and TypeScript 7" src="https://github.com/flumpiey/devcontainer-features/raw/main/assets/banner-light.svg" width="49%"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dstack-dark.svg"><img alt="dstack (private): agent skills that take a change from branch to a ready pull request" src="assets/cards/dstack-light.svg" width="49%"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pricesentry-dark.svg"><img alt="PriceSentry (private): self-hosted price tracker with alerts in any currency" src="assets/cards/pricesentry-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/whenstill-dark.svg"><img alt="MeditationTimer (private): Whenstill, a phased meditation timer for Android and iOS" src="assets/cards/whenstill-light.svg" width="49%"></picture>
+
 - **[manager-mcp](https://github.com/flumpiey/manager-mcp)**: MCP server that gives AI assistants access to a self-hosted Manager.io accounting instance. Read-only by default, with write permissions per domain.
 - **[linkwarden-mcp](https://github.com/flumpiey/linkwarden-mcp)**: MCP server with scoped, read-first access to a self-hosted Linkwarden library.
-- **[dstack-skills](https://github.com/flumpiey/dstack-skills)**: agent skills that take a change from branch to a reviewed, ready pull request.
 - **[devcontainer-features](https://github.com/flumpiey/devcontainer-features)**: Dev Container Features that join Tailscale, cap the Node version and add the TypeScript 7 compiler.
+- **dstack** (private): agent skills that take a change from branch to a reviewed, ready pull request.
+- **PriceSentry** (private): self-hosted price tracker with price checks, alerts in any currency and per-person accounts.
+- **Whenstill** (private, repo MeditationTimer): phased meditation timer for Android and iOS, with bells, presets, a session log and a smart reminder.
 
 ## Tools
 
