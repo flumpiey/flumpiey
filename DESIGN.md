@@ -180,7 +180,7 @@ readme-typing-svg with `font=Archivo&weight=800` and `repeat=false`, so it types
 
 Each card is the repo's own banner pair (`assets/banner-light.svg`, `assets/banner-dark.svg`): cream or navy field, a 64px logo square at the top right, a muted label row, the name at 84px and a lime band with one line in navy.
 
-- **Public repos** load the banners from the repo itself (`https://github.com/flumpiey/<repo>/raw/main/assets/...`) and link to the repo.
+- **Public repos** link to the repo. Their banners load from `assets/cards/` in this repo when a newer local copy exists (manager-mcp, linkwarden-mcp), otherwise from the repo itself (`https://github.com/flumpiey/<repo>/raw/main/assets/...`).
 - **Private repos** use copies in `assets/cards/` in this repo, with no link, and say "(private)" in the alt text and the text list. A README cannot load images from a private repo.
 
 ### Project List
