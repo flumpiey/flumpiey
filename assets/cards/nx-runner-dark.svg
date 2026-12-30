@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-labelledby="t d">
+<title id="t">NX-RUNNER</title>
+<desc id="d">Orca plugin that runs Nx targets from the sidebar.</desc>
+<rect width="1280" height="240" fill="#06004f"/>
+<g transform="translate(1168,24) scale(1.1875)"><rect width="64" height="64" fill="#f2ff26"/><rect x="12" y="10" width="10" height="10" fill="#06004f"/><rect x="12" y="44" width="10" height="10" fill="#06004f"/><rect x="15" y="20" width="4" height="24" fill="#06004f"/><rect x="19" y="30" width="11" height="4" fill="#06004f"/><polygon points="32,18 54,32 32,46" fill="#06004f"/></g>
+<text x="48" y="52" font-family="Archivo, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#cccce0" textLength="507" lengthAdjust="spacingAndGlyphs">GITHUB.COM/FLUMPIEY/NX-RUNNER-FOR-ORCA</text>
+<text x="48" y="144" font-family="Archivo, Helvetica Neue, Arial, sans-serif" font-size="84" font-weight="900" fill="#f5f0e8" textLength="524" lengthAdjust="spacingAndGlyphs">NX-RUNNER</text>
+<rect x="0" y="176" width="1280" height="64" fill="#f2ff26"/>
+<text x="48" y="218" font-family="Archivo, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#06004f" textLength="824" lengthAdjust="spacingAndGlyphs">Run Nx targets and affected projects from the Orca sidebar</text>
+<g transform="translate(1028,190)"><title>One-click runs</title><rect x="3" y="6" width="30" height="24" fill="none" stroke="#06004f" stroke-width="4"/><polyline points="9,13 14,18 9,23" fill="none" stroke="#06004f" stroke-width="3"/><rect x="17" y="21" width="10" height="3" fill="#06004f"/></g><g transform="translate(1084,190)"><title>Affected only</title><polygon points="3,5 33,5 21,19 21,31 15,34 15,19" fill="#06004f"/></g><g transform="translate(1140,190)"><title>Dependency graph</title><rect x="4" y="20" width="7" height="12" fill="#06004f"/><rect x="15" y="12" width="7" height="20" fill="#06004f"/><rect x="26" y="4" width="7" height="28" fill="#06004f"/></g><g transform="translate(1196,190)"><title>Checked commands</title><rect x="5" y="5" width="26" height="26" fill="none" stroke="#06004f" stroke-width="4"/><path d="M11 18 L16 23 L26 12" fill="none" stroke="#06004f" stroke-width="4"/></g>
+</svg>

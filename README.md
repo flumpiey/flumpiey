@@ -21,12 +21,19 @@ I am a senior full-stack and AI engineer in South Africa, with more than 10 year
 
 My current focus is AI and agent tooling: MCP servers, Claude API integrations, RAG pipelines and n8n automation.
 
+## Client work
+
+- **ResidencyWorks**: AI interview-prep MVP, built in one week with Next.js, Supabase, Stripe and the Claude API. Rated 5.0 on Upwork.
+- **EngagementFit**: took over a failing platform with 100k+ lines of legacy code, moved it to CodeIgniter 4 and added AI features.
+- **Major South African book retailer**: Shopify sync for 6M+ products, cut from weeks to hours.
+- **DANSA**: membership and debit order billing for 4,800+ active members, built with a team.
+
 ## What I'm building
 
 <a href="https://github.com/flumpiey/manager-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/manager-mcp-dark.svg"><img alt="manager-mcp: read-first, scope-gated Manager.io accounting for AI assistants" src="assets/cards/manager-mcp-light.svg" width="49%"></picture></a> <a href="https://github.com/flumpiey/linkwarden-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/linkwarden-mcp-dark.svg"><img alt="linkwarden-mcp: ask your AI about your Linkwarden bookmarks, collections and tags" src="assets/cards/linkwarden-mcp-light.svg" width="49%"></picture></a><br>
 <a href="https://github.com/flumpiey/devcontainer-features"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/flumpiey/devcontainer-features/raw/main/assets/banner-dark.svg"><img alt="devcontainer-features: Dev Container Features for Orca, Tailscale, Node limits and TypeScript 7" src="https://github.com/flumpiey/devcontainer-features/raw/main/assets/banner-light.svg" width="49%"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dstack-dark.svg"><img alt="dstack (private): agent skills that take a change from branch to a ready pull request" src="assets/cards/dstack-light.svg" width="49%"></picture><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pricesentry-dark.svg"><img alt="PriceSentry (private): self-hosted price tracker with alerts in any currency" src="assets/cards/pricesentry-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/whenstill-dark.svg"><img alt="MeditationTimer (private): Whenstill, a phased meditation timer for Android and iOS" src="assets/cards/whenstill-light.svg" width="49%"></picture><br>
-<a href="https://github.com/flumpiey/log-viewer-for-orca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/log-viewer-dark.svg"><img alt="Log Viewer: tail local and SSH log files in the Orca sidebar" src="assets/cards/log-viewer-light.svg" width="49%"></picture></a>
+<a href="https://github.com/flumpiey/log-viewer-for-orca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/log-viewer-dark.svg"><img alt="Log Viewer: tail local and SSH log files in the Orca sidebar" src="assets/cards/log-viewer-light.svg" width="49%"></picture></a> <a href="https://github.com/flumpiey/nx-runner-for-orca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nx-runner-dark.svg"><img alt="Nx Runner: run Nx targets and affected projects from the Orca sidebar" src="assets/cards/nx-runner-light.svg" width="49%"></picture></a>
 
 - **[manager-mcp](https://github.com/flumpiey/manager-mcp)**: MCP server that gives AI assistants access to a self-hosted Manager.io accounting instance. Read-only by default, with write permissions per domain.
 - **[linkwarden-mcp](https://github.com/flumpiey/linkwarden-mcp)**: MCP server with scoped, read-first access to a self-hosted Linkwarden library.
@@ -35,6 +42,7 @@ My current focus is AI and agent tooling: MCP servers, Claude API integrations, 
 - **PriceSentry** (private): self-hosted price tracker with price checks, alerts in any currency and per-person accounts.
 - **Whenstill** (private, repo MeditationTimer): phased meditation timer for Android and iOS, with bells, presets, a session log and a smart reminder.
 - **[Log Viewer](https://github.com/flumpiey/log-viewer-for-orca)**: Orca plugin that tails local and SSH log files in the sidebar, with level colours, find, saved watches and line-range copy.
+- **[Nx Runner](https://github.com/flumpiey/nx-runner-for-orca)**: Orca plugin that runs Nx targets, many projects or only the affected ones from the sidebar.
 
 ## Tools
 
